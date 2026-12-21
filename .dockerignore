@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!*.py
+!index.html
+test_*.py
+
+!requirements-production.txt

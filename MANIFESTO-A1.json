@@ -1,0 +1,86 @@
+{
+  "release": "Alpha A1",
+  "parent": "Morphosis Connect R2",
+  "genesis_recovered": false,
+  "master_backup_sha256": "223d6be87c363f3dd35eb82ef93999543836c9117b5a7438eab641f2799f7ce3",
+  "r2_sha256": "fd31c438d0159d4684374fd3345991bb664699a0d3dd490445210e0de63c33ea",
+  "original_morphosis_sha256": "815a8d738518d60bc2f0b6437c154372d1c5edc2c536a1dcfc6de14b3da914f2",
+  "test_result": "50 approved: 42 HTTP/SQLite/backup + 8 UI via HTTP bridge; native browser blocked",
+  "files": [
+    {
+      "path": "Morphosis-original.html",
+      "size": 111409,
+      "sha256": "815a8d738518d60bc2f0b6437c154372d1c5edc2c536a1dcfc6de14b3da914f2"
+    },
+    {
+      "path": "README.md",
+      "size": 7549,
+      "sha256": "2f788f737144500e17a00b467c23d93900982e951741675f146ebb57c27020ae"
+    },
+    {
+      "path": "alpha-chat.png",
+      "size": 104723,
+      "sha256": "5b11dd472ce3bd675e2fae885470240d7f356a28748fcb3dd7d356acfa5d967c"
+    },
+    {
+      "path": "alpha-mobile.png",
+      "size": 142105,
+      "sha256": "b59d4d5e44a81a95c29f4c3670d51794786b45c7c10afa6180a6843cb60c6734"
+    },
+    {
+      "path": "backup_db.py",
+      "size": 1076,
+      "sha256": "fc96d2ff4dea7ec9d31ea8d000202f67f86a79145e3b061a7bc626c4f01b0526"
+    },
+    {
+      "path": "bridge.js",
+      "size": 12828,
+      "sha256": "08c37b8ce3f363ffc4faf2125dbb6c6a858219f6ee139752e51d71ccdae58096"
+    },
+    {
+      "path": "build.py",
+      "size": 3472,
+      "sha256": "8b0c2a7fce278adac423e533c8de2d79a34d89fade50820b2b9305b9f8dd2f8d"
+    },
+    {
+      "path": "checkpoints/VYNT-Master-Backup.sha256",
+      "size": 89,
+      "sha256": "b14f367959e8f28c21357c680f695d01c4dc9a0a06c27f16fafed67b3a9a8245"
+    },
+    {
+      "path": "checkpoints/VYNT-Morphosis-Connect-R2.zip",
+      "size": 243777,
+      "sha256": "fd31c438d0159d4684374fd3345991bb664699a0d3dd490445210e0de63c33ea"
+    },
+    {
+      "path": "index.html",
+      "size": 124358,
+      "sha256": "ed76823c973424e76c1328995388b1c50b7f9b6f03f201dd99f0d517a5b125ce"
+    },
+    {
+      "path": "requirements-test.txt",
+      "size": 39,
+      "sha256": "afd8bd12dab46e15941ede9767a5e770899dab3fac6b32ee3f3b99c03fe3855b"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 54,
+      "sha256": "eb2b8c88b4dbc96cbae6e01c31cb807d6ef32227295d7200c15ba8d50e128438"
+    },
+    {
+      "path": "results.txt",
+      "size": 1904,
+      "sha256": "9559ceb967895b80a19c18a5fff4a7b8c58285b62ef74fdb05abce4e4a044ac6"
+    },
+    {
+      "path": "server.py",
+      "size": 16826,
+      "sha256": "04b6f23ec98808f251532846530072b3466e03328636905631e9928f889cf13b"
+    },
+    {
+      "path": "test_alpha.py",
+      "size": 13898,
+      "sha256": "d6f5970b2222dc6ac023bb515a1a5ec56f8f9f2d3ae5f9e08f7961f927e21319"
+    }
+  ]
+}

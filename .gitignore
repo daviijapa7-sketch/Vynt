@@ -1,0 +1,8 @@
+.env
+secrets/
+*.sqlite3*
+*.db*
+__pycache__/
+backups/
+.venv-production-test/
+.venv-sca/
