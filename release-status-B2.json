@@ -1,0 +1,206 @@
+{
+  "release": "Beta B2",
+  "base": "Beta B1",
+  "schema": 10,
+  "public_release": "NO-GO",
+  "local_isolated_homologation": "GO",
+  "checks": {
+    "inherited": 526,
+    "new": 44,
+    "total": 570,
+    "passed": 570
+  },
+  "load": {
+    "catalog_records": 2400,
+    "concurrency": 24,
+    "read": {
+      "requests": 1600,
+      "seconds": 5.791,
+      "rps": 276.28,
+      "p50_ms": 84.77,
+      "p95_ms": 107.97,
+      "max_ms": 146.49,
+      "status": {
+        "200": 1600
+      }
+    },
+    "mixed_360_reads_120_writes": {
+      "requests": 480,
+      "seconds": 1.562,
+      "rps": 307.31,
+      "p50_ms": 90.36,
+      "p95_ms": 108.83,
+      "max_ms": 124.77,
+      "status": {
+        "200": 480
+      }
+    },
+    "environment": "loopback TLS; Uvicorn OperationalApp; no Caddy/Docker; synthetic fixtures"
+  },
+  "media_load": {
+    "catalog_records": 2400,
+    "initial_processed_images": 480,
+    "initial_image_bytes": 80779830,
+    "concurrency": 24,
+    "all": {
+      "requests": 768,
+      "seconds": 2.448,
+      "rps": 313.67,
+      "p50_ms": 87.94,
+      "p95_ms": 127.29,
+      "max_ms": 160.59,
+      "status": {
+        "200": 768
+      }
+    },
+    "by_kind": {
+      "catalog": {
+        "requests": 480,
+        "seconds": 2.448,
+        "rps": 196.05,
+        "p50_ms": 101.23,
+        "p95_ms": 131.27,
+        "max_ms": 160.59,
+        "status": {
+          "200": 480
+        }
+      },
+      "favorite": {
+        "requests": 120,
+        "seconds": 2.448,
+        "rps": 49.01,
+        "p50_ms": 28.54,
+        "p95_ms": 59.95,
+        "max_ms": 108.1,
+        "status": {
+          "200": 120
+        }
+      },
+      "full_image": {
+        "requests": 40,
+        "seconds": 2.448,
+        "rps": 16.34,
+        "p50_ms": 22.17,
+        "p95_ms": 52.5,
+        "max_ms": 83.7,
+        "status": {
+          "200": 40
+        }
+      },
+      "thumbnail": {
+        "requests": 120,
+        "seconds": 2.448,
+        "rps": 49.01,
+        "p50_ms": 23.45,
+        "p95_ms": 44.95,
+        "max_ms": 74.84,
+        "status": {
+          "200": 120
+        }
+      },
+      "upload": {
+        "requests": 8,
+        "seconds": 2.448,
+        "rps": 3.27,
+        "p50_ms": 86.57,
+        "p95_ms": 103.86,
+        "max_ms": 112.86,
+        "status": {
+          "200": 8
+        }
+      }
+    },
+    "environment": "HTTPS loopback, 24 threads, synthetic media, uploads serial by lock within mixed workload, no Caddy/Docker"
+  },
+  "negative_load": {
+    "catalog_records": 2400,
+    "initial_processed_images": 480,
+    "initial_image_bytes": 80779830,
+    "concurrency": 24,
+    "all": {
+      "requests": 768,
+      "seconds": 16.151,
+      "rps": 47.55,
+      "p50_ms": 617.22,
+      "p95_ms": 1064.59,
+      "max_ms": 1307.69,
+      "status": {
+        "200": 768
+      }
+    },
+    "by_kind": {
+      "catalog": {
+        "requests": 480,
+        "seconds": 16.151,
+        "rps": 29.72,
+        "p50_ms": 797.24,
+        "p95_ms": 1101.09,
+        "max_ms": 1307.69,
+        "status": {
+          "200": 480
+        }
+      },
+      "favorite": {
+        "requests": 120,
+        "seconds": 16.151,
+        "rps": 7.43,
+        "p50_ms": 14.88,
+        "p95_ms": 27.42,
+        "max_ms": 96.68,
+        "status": {
+          "200": 120
+        }
+      },
+      "full_image": {
+        "requests": 40,
+        "seconds": 16.151,
+        "rps": 2.48,
+        "p50_ms": 12.34,
+        "p95_ms": 19.51,
+        "max_ms": 96.19,
+        "status": {
+          "200": 40
+        }
+      },
+      "thumbnail": {
+        "requests": 120,
+        "seconds": 16.151,
+        "rps": 7.43,
+        "p50_ms": 11.73,
+        "p95_ms": 23.59,
+        "max_ms": 68.37,
+        "status": {
+          "200": 120
+        }
+      },
+      "upload": {
+        "requests": 8,
+        "seconds": 16.151,
+        "rps": 0.5,
+        "p50_ms": 62.41,
+        "p95_ms": 87.17,
+        "max_ms": 133.73,
+        "status": {
+          "200": 8
+        }
+      }
+    },
+    "environment": "HTTPS loopback, 24 threads, synthetic media, uploads serial by lock within mixed workload, no Caddy/Docker"
+  },
+  "gates": {
+    "G01": "local_pass_final_runtime_pending",
+    "G02": "blocked_candidate_install_and_SCA",
+    "G03": "local_TLS_pass_proxy_public_pending",
+    "G04": "MFA_local_pass_external_SMTP_and_device_pending",
+    "G05": "independent_audit_pending",
+    "G06": "local_pass_real_restore_reconciliation_pending",
+    "G07": "offsite_backup_RPO_RTO_pending",
+    "G08": "local_p95_pass_final_host_pending",
+    "G09": "partial_keyboard_bridge_and_responsive_pass",
+    "G10": "legal_review_pending",
+    "G11": "local_pass_human_homologation_pending"
+  },
+  "external_deployment": false,
+  "external_mail_sent": false,
+  "docker_executed": false
+}

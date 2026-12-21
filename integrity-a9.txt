@@ -1,0 +1,13 @@
+OK VYNT-Master-Backup.zip 223d6be87c363f3dd35eb82ef93999543836c9117b5a7438eab641f2799f7ce3
+OK VYNT-Alpha-A1.zip af6b0cae0974cdf384dc61775c62098daa53ef6014594be015b3d555ac1cffd8
+OK VYNT-Alpha-A2.zip 9cfc2741095cc1b273e546779ec26d44f8d9a296e7d72b5cc5cf0063fd5ee867
+OK VYNT-Alpha-A3.zip 2f685a6e07887dd41b33766d09130441ca9ad47503ae8ca9efb2f5efee20d5f2
+OK VYNT-Alpha-A4.zip 8babc6eb019605d79b92bd414ad823091faa1dd554180ed013fd508ee3f978ba
+OK VYNT-Alpha-A5.zip 257d7ef260df37670b0405b08ef504d75e2c5442f2d809312e01ad97df79585e
+OK VYNT-Alpha-A6.zip 4720404ac16a895fd946ffcaee9f8d3bbaceae3b61e6c6a0996c83ca6003db84
+OK VYNT-Alpha-A7.zip e3b56c30827b0457beaecfb54f0f4f8a6f1fe1fd95c1815ccc832ad0fa40a201
+OK VYNT-Alpha-A8.zip a5526b6dad3aca17c9c334e90fd752db6416fdbdd24497d01f4fbcd8d51025c3
+OK VYNT-Alpha-A8-Codigo.zip f32edcdc13f30dd8e86752ded974ec23e242c789c562835c8a24f17aefb0727d
+OK A1-A7 nested inside authentic A8
+OK Morphosis-original.html and index.html unchanged
+OK HTML reproduced

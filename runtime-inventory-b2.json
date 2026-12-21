@@ -1,0 +1,202 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sqlite": "3.46.1",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+  "dependencies": {
+    "starlette": {
+      "version": "0.50.0",
+      "requires": [
+        "anyio<5,>=3.6.2",
+        "typing-extensions>=4.10.0; python_version < '3.13'",
+        "httpx<0.29.0,>=0.27.0; extra == 'full'",
+        "itsdangerous; extra == 'full'",
+        "jinja2; extra == 'full'",
+        "python-multipart>=0.0.18; extra == 'full'",
+        "pyyaml; extra == 'full'"
+      ]
+    },
+    "uvicorn": {
+      "version": "0.48.0",
+      "requires": [
+        "click>=7.0",
+        "h11>=0.8",
+        "typing-extensions>=4.0; python_version < '3.11'",
+        "colorama>=0.4; (sys_platform == 'win32') and extra == 'standard'",
+        "httptools>=0.6.3; extra == 'standard'",
+        "python-dotenv>=0.13; extra == 'standard'",
+        "pyyaml>=5.1; extra == 'standard'",
+        "uvloop>=0.15.1; (sys_platform != 'win32' and (sys_platform != 'cygwin' and platform_python_implementation != 'PyPy')) and extra == 'standard'",
+        "watchfiles>=0.20; extra == 'standard'",
+        "websockets>=10.4; extra == 'standard'"
+      ]
+    },
+    "argon2-cffi": {
+      "version": "25.1.0",
+      "requires": [
+        "argon2-cffi-bindings"
+      ]
+    },
+    "argon2-cffi-bindings": {
+      "version": "25.1.0",
+      "requires": [
+        "cffi>=1.0.1; python_version < \"3.14\"",
+        "cffi>=2.0.0b1; python_version >= \"3.14\""
+      ]
+    },
+    "Pillow": {
+      "version": "12.3.0",
+      "requires": [
+        "furo; extra == \"docs\"",
+        "olefile; extra == \"docs\"",
+        "sphinx>=8.2; extra == \"docs\"",
+        "sphinx-autobuild; extra == \"docs\"",
+        "sphinx-copybutton; extra == \"docs\"",
+        "sphinx-inline-tabs; extra == \"docs\"",
+        "sphinxext-opengraph; extra == \"docs\"",
+        "olefile; extra == \"fpx\"",
+        "olefile; extra == \"mic\"",
+        "arro3-compute; extra == \"test-arrow\"",
+        "arro3-core; extra == \"test-arrow\"",
+        "nanoarrow; extra == \"test-arrow\"",
+        "pyarrow; extra == \"test-arrow\"",
+        "coverage>=7.4.2; extra == \"tests\"",
+        "defusedxml; extra == \"tests\"",
+        "markdown2; extra == \"tests\"",
+        "olefile; extra == \"tests\"",
+        "packaging; extra == \"tests\"",
+        "pytest; extra == \"tests\"",
+        "pytest-cov; extra == \"tests\"",
+        "pytest-timeout; extra == \"tests\"",
+        "pytest-xdist; extra == \"tests\"",
+        "setuptools; extra == \"tests\"",
+        "trove-classifiers>=2024.10.12; extra == \"tests\"",
+        "defusedxml; extra == \"xmp\""
+      ]
+    },
+    "cryptography": {
+      "version": "46.0.4",
+      "requires": [
+        "cffi>=1.14 ; python_full_version == '3.8.*' and platform_python_implementation != 'PyPy'",
+        "cffi>=2.0.0 ; python_full_version >= '3.9' and platform_python_implementation != 'PyPy'",
+        "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+        "bcrypt>=3.1.5 ; extra == 'ssh'",
+        "nox[uv]>=2024.4.15 ; extra == 'nox'",
+        "cryptography-vectors==46.0.4 ; extra == 'test'",
+        "pytest>=7.4.0 ; extra == 'test'",
+        "pytest-benchmark>=4.0 ; extra == 'test'",
+        "pytest-cov>=2.10.1 ; extra == 'test'",
+        "pytest-xdist>=3.5.0 ; extra == 'test'",
+        "pretend>=0.7 ; extra == 'test'",
+        "certifi>=2024 ; extra == 'test'",
+        "pytest-randomly ; extra == 'test-randomorder'",
+        "sphinx>=5.3.0 ; extra == 'docs'",
+        "sphinx-rtd-theme>=3.0.0 ; extra == 'docs'",
+        "sphinx-inline-tabs ; extra == 'docs'",
+        "pyenchant>=3 ; extra == 'docstest'",
+        "readme-renderer>=30.0 ; extra == 'docstest'",
+        "sphinxcontrib-spelling>=7.3.1 ; extra == 'docstest'",
+        "build>=1.0.0 ; extra == 'sdist'",
+        "ruff>=0.11.11 ; extra == 'pep8test'",
+        "mypy>=1.14 ; extra == 'pep8test'",
+        "check-sdist ; extra == 'pep8test'",
+        "click>=8.0.1 ; extra == 'pep8test'"
+      ]
+    },
+    "cffi": {
+      "version": "2.0.0",
+      "requires": [
+        "pycparser; implementation_name != \"PyPy\""
+      ]
+    },
+    "pycparser": {
+      "version": "3.0",
+      "requires": []
+    },
+    "anyio": {
+      "version": "4.13.0",
+      "requires": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.5; python_version < \"3.13\"",
+        "trio>=0.32.0; extra == \"trio\""
+      ]
+    },
+    "idna": {
+      "version": "3.17",
+      "requires": [
+        "ruff >= 0.6.2 ; extra == \"all\"",
+        "mypy >= 1.11.2 ; extra == \"all\"",
+        "pytest >= 8.3.2 ; extra == \"all\""
+      ]
+    },
+    "sniffio": {
+      "installed": false
+    },
+    "typing-extensions": {
+      "version": "4.16.0",
+      "requires": []
+    },
+    "click": {
+      "version": "8.1.8",
+      "requires": [
+        "colorama; platform_system == 'Windows'",
+        "importlib-metadata; python_version < '3.8'"
+      ]
+    },
+    "h11": {
+      "version": "0.16.0",
+      "requires": []
+    },
+    "playwright": {
+      "version": "1.57.0",
+      "requires": [
+        "pyee<14,>=13",
+        "greenlet<4.0.0,>=3.1.1"
+      ]
+    },
+    "greenlet": {
+      "version": "3.5.1",
+      "requires": [
+        "Sphinx; extra == \"docs\"",
+        "furo; extra == \"docs\"",
+        "objgraph; extra == \"test\"",
+        "psutil; extra == \"test\"",
+        "setuptools; extra == \"test\""
+      ]
+    },
+    "pyee": {
+      "version": "13.0.1",
+      "requires": [
+        "typing-extensions",
+        "build; extra == \"dev\"",
+        "flake8; extra == \"dev\"",
+        "flake8-black; extra == \"dev\"",
+        "pytest; extra == \"dev\"",
+        "pytest-asyncio; python_version >= \"3.4\" and extra == \"dev\"",
+        "pytest-trio; python_version >= \"3.7\" and extra == \"dev\"",
+        "black; extra == \"dev\"",
+        "isort; extra == \"dev\"",
+        "jupyter-console; extra == \"dev\"",
+        "mkdocs; extra == \"dev\"",
+        "mkdocs-include-markdown-plugin; extra == \"dev\"",
+        "mkdocstrings[python]; extra == \"dev\"",
+        "mypy; extra == \"dev\"",
+        "sphinx; extra == \"dev\"",
+        "toml; extra == \"dev\"",
+        "tox; extra == \"dev\"",
+        "trio; extra == \"dev\"",
+        "trio; python_version > \"3.6\" and extra == \"dev\"",
+        "trio-typing; python_version > \"3.6\" and extra == \"dev\"",
+        "twine; extra == \"dev\"",
+        "twisted; extra == \"dev\"",
+        "validate-pyproject[all]; extra == \"dev\""
+      ]
+    },
+    "packaging": {
+      "version": "25.0",
+      "requires": []
+    }
+  },
+  "note": "Invent\u00e1rio local; n\u00e3o \u00e9 SCA nem lock de produ\u00e7\u00e3o."
+}

@@ -1,0 +1,15 @@
+VYNT-Master-Backup.zip: OK
+VYNT-Alpha-A1.zip: OK
+VYNT-Alpha-A2.zip: OK
+VYNT-Alpha-A3.zip: OK
+VYNT-Alpha-A4.zip: OK
+VYNT-Alpha-A5.zip: OK
+VYNT-Alpha-A6.zip: OK
+VYNT-Alpha-A7.zip: OK
+VYNT-Alpha-A8.zip: OK
+VYNT-Alpha-A9.zip: OK
+VYNT-Beta-B1.zip: OK
+VYNT-Beta-B1-Codigo.zip: OK
+Morphosis byte-identical
+Cadeia B1→A9→A8→A1–A7: hashes dos ZIPs aninhados confirmados.
+HTML regenerado byte a byte.

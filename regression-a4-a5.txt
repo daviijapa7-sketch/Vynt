@@ -1,0 +1,76 @@
+PASS Migração A3→A5 preserva anúncio e cria variante padrão
+PASS Migração A4 repetível
+PASS Rollback integral da migração Trade
+PASS Estoque inicial e histórico do novo anúncio
+PASS Visitante não acessa negociação
+PASS Comprador recebe apenas estoque disponível
+PASS Terceiro não altera estoque
+PASS CSRF exigido para mutação Trade
+PASS Chave idempotente obrigatória
+PASS Estoque rejeita booleanos e negativos
+PASS Variante independente e nome normalizado
+PASS Variante de outro anúncio recusada
+PASS Proposta para anúncio próprio recusada
+PASS Quantidade, preço e total validados
+PASS Quantidade além do disponível recusada
+PASS Proposta não reserva estoque
+PASS Replay da mesma proposta e duplicata semântica
+PASS Chave reutilizada com outros termos recusada
+PASS Terceiro não lê ou altera proposta
+PASS Comprador não aceita própria proposta
+PASS Contraproposta inválida rejeitada
+PASS Contraproposta atualiza valor e troca turno
+PASS Revisão antiga não aceita termos alterados
+PASS Vendedor não aceita própria contraproposta
+PASS Concorrência pela última unidade: uma reserva
+PASS Variante separada não afetada pela reserva
+PASS Estoque não pode cair abaixo de reservas
+PASS Edição de anúncio congelada durante reserva
+PASS Upload de foto congelado durante reserva
+PASS Uma confirmação de cancelamento não libera
+PASS Votos conflitantes não concluem nem liberam
+PASS Reserva antiga sinalizada sem liberação automática
+PASS Retirada do voto preserva a reserva
+PASS Cancelamento consensual libera uma unidade
+PASS Replay do cancelamento não libera duas vezes
+PASS Estado terminal rejeita nova ação
+PASS Proposta concorrente pode reservar após liberação
+PASS Primeira conclusão não consome estoque
+PASS Conclusão bilateral consome uma unidade
+PASS Replay da conclusão não consome novamente
+PASS Histórico conserva valores, atores e revisões
+PASS Ajuste de estoque com revisão
+PASS Quatro envios concorrentes idempotentes
+PASS Reserva de múltiplas unidades
+PASS Moderação não libera reservas automaticamente
+PASS Terceiro não acessa estoque restrito
+PASS Partes ainda resolvem reserva moderada
+PASS Mudança do anúncio invalida aceite de proposta antiga
+PASS Recusa não modifica estoque
+PASS Retirada unilateral antes de reserva
+PASS Radar reconhece estoque disponível
+PASS Reserva integral oculta catálogo e alertas
+PASS Liberação restaura catálogo e alerta sem duplicação
+PASS Falha após alteração reverte reserva e auditoria
+PASS Aceite funciona após rollback
+PASS Aceite e ajuste de estoque concorrentes não violam saldo
+PASS Votos concorrentes com revisão idêntica não perdem atualização
+PASS Retry com revisão nova encerra exatamente uma vez
+PASS Pausa impede novo aceite mas permite recusa
+PASS Quota de criação aplicada pelo servidor
+PASS Backup A5 mantém reservas e eventos
+PASS Invariantes finais de estoque e FK
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:57903/
+Call log:
+  - navigating to "http://127.0.0.1:57903/", waiting until "load"
+
+PASS UI proposta mostra preço unitário e total
+PASS UI proposta persiste e renderiza HTML como texto
+PASS UI aceite cria reserva no backend
+PASS UI registra voto unilateral sem liberar
+PASS UI cancelamento bilateral libera unidade
+PASS UI exibe histórico real
+PASS UI adiciona variante persistente
+PASS UI sem overflow e sem erros JS
+Modo UI: ponte HTTP
+TOTAL 70

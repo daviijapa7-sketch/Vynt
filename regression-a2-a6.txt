@@ -1,0 +1,55 @@
+PASS Migração v1→v6 preserva anúncio anterior
+PASS Migração repetível sem recriar tabelas
+PASS Rollback em migração incompleta
+PASS Upload visitante bloqueado
+PASS Upload de terceiro bloqueado
+PASS Upload sem CSRF bloqueado
+PASS Upload origem externa bloqueado
+PASS Upload rejeita SVG
+PASS Upload rejeita base64 inválido
+PASS Upload rejeita JPEG truncado
+PASS Upload rejeita dimensões excessivas
+PASS Upload limita corpo antes de processar
+PASS Upload rejeita WebP animado
+PASS Upload repetido não duplica imagem
+PASS JPEG reconstruído, EXIF e anexos descartados, orientação aplicada
+PASS Miniatura limitada a 480 px
+PASS Headers de mídia segura
+PASS Galeria ordenada e capa estável
+PASS Terceiro não lê editor privado nem remove foto
+PASS Pausa bloqueia mídia pública; dono mantém acesso
+PASS Edição de terceiro bloqueada
+PASS Edição rejeita categoria inválida
+PASS Controle de revisão impede sobrescrita concorrente
+PASS Edição preserva fotos e aparece no catálogo
+PASS Edição obsoleta não altera conteúdo
+PASS Limite de galeria transacional sob concorrência
+PASS Remoção idempotente e foto antiga indisponível
+PASS Paginação default sem truncamento do total
+PASS Busca global sem acento encontra item fora da primeira página
+PASS Filtros globais de categoria, preço e ordem
+PASS Parâmetros duplicados e inválidos rejeitados
+PASS Padrão de busca literal, sem wildcard ou SQL
+PASS Favoritos paginados por conta, inclusive fora da página
+PASS Backup v2 preserva galeria e revisão
+PASS Moderação bloqueia acesso público e alterações de mídia
+PASS Quota por conta bloqueia armazenamento excedente
+PASS Revalidação de autorização após processamento fora do lock
+37 verificações novas HTTP/SQLite aprovadas.
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:49191/
+Call log:
+  - navigating to "http://127.0.0.1:49191/", waiting until "load"
+
+PASS UI primeira página 24 produtos
+PASS UI página seguinte
+PASS UI busca global e retorno à primeira página
+PASS UI miniatura recebida do servidor
+PASS UI galeria com quatro fotos, sem placeholder duplicado
+PASS UI navegação galeria e miniaturas
+PASS UI edição preenche dados reais
+PASS UI envio real de imagem e limite
+PASS UI remoção e reabertura de limite
+PASS UI edição persistente
+PASS UI mobile sem overflow e sem erros JS
+Modo UI: ponte HTTP
+TOTAL 48

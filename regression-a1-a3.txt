@@ -1,0 +1,57 @@
+PASS TCP real / página
+PASS Sem catálogo fictício
+PASS Visitante bloqueado
+PASS Senha incorreta
+PASS Login e cookie HttpOnly SameSite
+PASS Segunda conta independente
+PASS Origem externa rejeitada
+PASS CSRF de outra sessão rejeitado
+PASS Host inválido
+PASS JSON duplicado rejeitado
+PASS NaN rejeitado
+PASS Corpo excessivo bloqueado
+PASS Centavos inteiros obrigatórios
+PASS Criação real e centavos preservados
+PASS Repetição idempotente
+PASS Chave com outro conteúdo dá conflito
+PASS Seis criações concorrentes, um único registro
+PASS Radar privado
+PASS Proprietário exclusivo
+PASS Favorito persistente e isolado
+PASS Favorito PUT idempotente
+PASS Pausa remove anúncio e favorito público
+PASS Republicação pelo dono
+PASS Conversa única comprador/anúncio
+PASS Não conversa com próprio anúncio
+PASS Terceira conta não lê nem envia mensagem
+PASS Mensagem idempotente e privada
+PASS Resposta do vendedor
+PASS Restrição bloqueia mensagem e preserva histórico
+PASS Moderação não contornável pelo dono
+PASS Favorito novo em anúncio restrito bloqueado
+PASS Remover favorito oculto permitido
+PASS Logout revoga sessão
+PASS Cookie revogado não autentica
+PASS Senha hash Argon2id e sessão hash
+PASS Sessão expirada
+PASS Reabertura do banco preserva dados
+PASS Limite por credencial
+PASS CSP script hash
+PASS Backup SQLite consistente e restaurável
+PASS Backup não sobrescreve arquivo
+PASS Banco de outro projeto recusado
+42 verificações HTTP/SQLite/backup aprovadas.
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:43601/
+Call log:
+  - navigating to "http://127.0.0.1:43601/", waiting until "load"
+
+PASS UI visitante
+PASS UI login com sessão HTTP
+PASS UI publicação e XSS literal
+PASS UI favorito real
+PASS UI Radar e painel privado
+PASS UI logout
+PASS UI mensagem e HTML literal
+PASS Sem erros JS
+Modo UI: ponte HTTP
+TOTAL 50

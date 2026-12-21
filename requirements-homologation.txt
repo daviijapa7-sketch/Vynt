@@ -1,0 +1,2 @@
+-r requirements-production.txt
+playwright==1.57.0

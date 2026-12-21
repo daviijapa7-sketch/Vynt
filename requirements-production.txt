@@ -1,0 +1,7 @@
+starlette==1.10.0
+uvicorn==0.48.0
+argon2-cffi==25.1.0
+Pillow==13.0.0
+
+cryptography==51.0.1
+anyio==4.13.0

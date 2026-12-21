@@ -1,0 +1,72 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sqlite": "3.46.1",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+  "dependencies": {
+    "cryptography": {
+      "installed": "46.0.4",
+      "requires": [
+        "cffi>=2.0.0; python_full_version >= \"3.9\" and platform_python_implementation != \"PyPy\""
+      ]
+    },
+    "cffi": {
+      "installed": "2.0.0",
+      "requires": [
+        "pycparser; implementation_name != \"PyPy\""
+      ]
+    },
+    "pycparser": {
+      "installed": "3.0",
+      "requires": []
+    },
+    "pillow": {
+      "installed": "12.3.0",
+      "requires": []
+    },
+    "argon2-cffi": {
+      "installed": "25.1.0",
+      "requires": [
+        "argon2-cffi-bindings"
+      ]
+    },
+    "argon2-cffi-bindings": {
+      "installed": "25.1.0",
+      "requires": [
+        "cffi>=1.0.1; python_version < \"3.14\""
+      ]
+    },
+    "uvicorn": {
+      "installed": "0.48.0",
+      "requires": [
+        "click>=7.0",
+        "h11>=0.8"
+      ]
+    },
+    "h11": {
+      "installed": "0.16.0",
+      "requires": []
+    },
+    "click": {
+      "installed": "8.1.8",
+      "requires": []
+    },
+    "starlette": {
+      "installed": "0.50.0",
+      "requires": [
+        "anyio<5,>=3.6.2"
+      ]
+    },
+    "anyio": {
+      "installed": "4.13.0",
+      "requires": [
+        "idna>=2.8"
+      ]
+    },
+    "idna": {
+      "installed": "3.17",
+      "requires": []
+    }
+  },
+  "note": "Local tested inventory only; not production SBOM or SCA."
+}
