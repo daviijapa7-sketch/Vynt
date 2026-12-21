@@ -1,0 +1,62 @@
+PASS Migração v6→v8 preserva usuário e sessão sem inventar verificação
+PASS Sem SMTP, cadastro falha explicitamente
+PASS Sem SMTP, reset falha explicitamente
+PASS Sem SMTP, nenhum token criado
+Falha de transporte de e-mail; nenhum segredo registrado
+PASS Falha do transporte não expõe segredo nem confirma envio
+PASS Falha de transporte não cria conta
+PASS Cadastro exige origem correta
+PASS E-mail inválido bloqueado
+PASS Quatro pedidos simultâneos emitem um código
+PASS Sem usuário antes da prova; token apenas hash
+PASS Código não aparece na resposta HTTP
+PASS Login antes da prova negado
+PASS Senha curta negada
+PASS Código não serve para outro endereço
+PASS Código de cadastro não serve para reset
+PASS Consumo concorrente único
+PASS Reuso do código negado
+PASS Conta verificada entra com senha escolhida
+PASS Cadastro não permite escolha de função
+PASS Segunda sessão independente
+PASS Perfil privado, sem código e sem senha
+PASS Terceira conta independente
+PASS CSRF de outra conta bloqueado
+PASS Edição concorrente perfil CAS
+PASS Perfil persiste
+PASS Sessões listadas sem token de autenticação
+PASS Outra conta não revoga sessão
+PASS Revogação seletiva
+PASS Conta existente não recebe código de cadastro
+PASS Reset inexistente tem resposta genérica
+PASS Staff não recebe reset público
+PASS Conta legado não verificada conserva acesso
+PASS Verificação exige sessão
+PASS Verificação exige CSRF
+PASS Pedido de verificação legado
+PASS Verificação ligada à própria sessão
+PASS Prova de posse legado
+PASS Nova sessão antes de reset
+PASS Reset concorrente único
+PASS Reset revoga todas as sessões
+PASS Senha anterior inválida
+PASS Senha nova válida
+PASS Revogação geral
+PASS Pedido código expiração
+PASS Código expirado negado
+PASS Pedido reset antes de elevação de função
+PASS Mudança de função invalida tokens e sessão
+PASS Limite de tentativas persiste após falhas
+PASS Sem exposição em catálogo
+PASS Backup v8 íntegro
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:60959/
+Call log:
+  - navigating to "http://127.0.0.1:60959/", waiting until "load"
+
+PASS UI cadastro com prova via HTTP
+PASS UI perfil literal e verificado
+PASS UI edição persistente
+PASS UI cinco larguras sem overflow
+PASS UI revogação geral e retorno visitante
+Modo UI: ponte HTTP
+TOTAL 55
