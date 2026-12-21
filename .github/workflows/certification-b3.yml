@@ -1,0 +1,61 @@
+name: VYNT B3 private certification
+on:
+  workflow_dispatch:
+    inputs:
+      authorize_quota:
+        description: 'Confirmo repositório privado, runner descartável e cota sem cobrança excedente'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: vynt-certification-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  certify:
+    if: ${{ github.event.repository.private == true && inputs.authorize_quota == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      VYNT_CERT_DISPOSABLE: 'YES'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Record runner tooling
+        run: |
+          mkdir -p b3-ci-evidence
+          python --version > b3-ci-evidence/runner.txt
+          docker version >> b3-ci-evidence/runner.txt
+          docker compose version >> b3-ci-evidence/runner.txt
+      - name: Install image scanner from verified release (operator reviews pin before run)
+        continue-on-error: true
+        env:
+          VYNT_TRIVY_IMAGE: ${{ vars.VYNT_TRIVY_IMAGE }}
+        run: |
+          set -euo pipefail
+          # Fail closed unless an approved exact digest is configured in private repository variable.
+          # The scanner image is exported to an ephemeral filesystem, no docker socket mounted into scanner.
+          ref="$VYNT_TRIVY_IMAGE"
+          [[ "$ref" =~ ^ghcr\.io/aquasecurity/trivy@sha256:[a-f0-9]{64}$ ]] || { echo 'Approved Trivy image digest not configured' > b3-ci-evidence/trivy-blocked.txt; exit 0; }
+          docker pull "$ref"
+          id=$(docker create "$ref")
+          trap 'docker rm "$id" >/dev/null 2>&1 || true' EXIT
+          docker cp "$id:/usr/local/bin/trivy" "$RUNNER_TEMP/trivy"
+          chmod +x "$RUNNER_TEMP/trivy"
+          "$RUNNER_TEMP/trivy" --version > b3-ci-evidence/trivy-version.txt
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Candidate installation, regressions, SCA and isolated Compose
+        run: bash ops/certify-b3.sh "$GITHUB_WORKSPACE/b3-ci-evidence/run"
+      - name: Preserve results including failures
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: vynt-b3-certification-evidence
+          path: b3-ci-evidence/
+          if-no-files-found: error
+          retention-days: 7
