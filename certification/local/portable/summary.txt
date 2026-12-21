@@ -1,0 +1,2 @@
+test_b1.py exit=0 TOTAL 32
+test_b2.py exit=0 TOTAL 40
