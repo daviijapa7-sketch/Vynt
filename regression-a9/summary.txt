@@ -1,0 +1,10 @@
+All eight previous suites executed on v9 schema, before final isolated refinements to outbox worker/operational wrapper.
+test_alpha.py:0
+test_a2.py:0
+test_a3.py:0
+test_a4.py:0
+test_a5.py:0
+test_a6.py:0
+test_a7.py:0
+test_a8.py:0
+TOTAL 439 checks (50+48+52+70+48+58+55+58).
