@@ -1,0 +1,8 @@
+PASS Gate bloqueia starlette isoladamente
+PASS Gate bloqueia Pillow isoladamente
+PASS Gate bloqueia cryptography isoladamente
+PASS Versões candidatas passam condição de versão simulada
+PASS Gate real recusa versões locais antigas
+PASS Auditoria somente leitura aprova banco consistente
+PASS Auditoria rejeita divergência de estoque e histórico
+TOTAL 7

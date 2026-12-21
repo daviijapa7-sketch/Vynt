@@ -1,0 +1,7 @@
+PASS 2.400 anúncios e 480 imagens processadas; integridade inicial
+PASS Miniatura JPEG válida em HTTPS
+LOAD {"catalog_records": 2400, "initial_processed_images": 480, "initial_image_bytes": 80779830, "concurrency": 24, "all": {"requests": 768, "seconds": 2.448, "rps": 313.67, "p50_ms": 87.94, "p95_ms": 127.29, "max_ms": 160.59, "status": {"200": 768}}, "by_kind": {"catalog": {"requests": 480, "seconds": 2.448, "rps": 196.05, "p50_ms": 101.23, "p95_ms": 131.27, "max_ms": 160.59, "status": {"200": 480}}, "favorite": {"requests": 120, "seconds": 2.448, "rps": 49.01, "p50_ms": 28.54, "p95_ms": 59.95, "max_ms": 108.1, "status": {"200": 120}}, "full_image": {"requests": 40, "seconds": 2.448, "rps": 16.34, "p50_ms": 22.17, "p95_ms": 52.5, "max_ms": 83.7, "status": {"200": 40}}, "thumbnail": {"requests": 120, "seconds": 2.448, "rps": 49.01, "p50_ms": 23.45, "p95_ms": 44.95, "max_ms": 74.84, "status": {"200": 120}}, "upload": {"requests": 8, "seconds": 2.448, "rps": 3.27, "p50_ms": 86.57, "p95_ms": 103.86, "max_ms": 112.86, "status": {"200": 8}}}, "environment": "HTTPS loopback, 24 threads, synthetic media, uploads serial by lock within mixed workload, no Caddy/Docker"}
+PASS 768 requisições mistas sem erro HTTP
+PASS 120 favoritos e oito uploads persistidos, invariantes e FKs preservados
+TARGET True catalog True
+TOTAL 4
