@@ -1,0 +1,1 @@
+No automated public GO: independent audit, host, external SMTP, offsite backup and human/legal checks remain mandatory.
