@@ -1,0 +1,64 @@
+PASS Migração v5→v7 preserva anúncio e estoque
+PASS Migração repetível
+PASS Rollback integral da migração Shield
+PASS Visitante sem acesso aos casos
+PASS Membro não vê fila administrativa
+PASS CSRF, origem e chave obrigatórios
+PASS Campos, categorias, razão e alvo validados
+PASS Auto denúncia e alvo inexistente bloqueados
+PASS Denúncia concorrente deduplicada
+PASS Denúncia conflitante não sobrescreve relato
+PASS Terceiro e dono não leem denúncia inicial
+PASS Fila apenas moderador, evidência textual literal
+PASS Denunciante não decide e revisor não atua antes do recurso
+PASS Não é possível inserir campos administrativos
+PASS Restrição concorrente: um único aceite
+PASS Restrição retira anúncio do catálogo e Radar sem alterar estoque
+PASS Dono vê decisão, não relato ou identidade
+PASS Denunciante não pode recorrer da restrição
+PASS Recurso persistente e privado
+PASS Mesmo moderador e outro moderador não julgam recurso
+PASS Revisor pode restaurar apenas restrição do caso
+PASS Histórico completo, quatro eventos e decisão rastreável
+PASS Repetição de decisão obsoleta não muda estoque
+PASS Chave idempotente retorna mesmo caso
+PASS Denunciante pode recorrer do arquivamento
+PASS Revisor reabre sem restringir unilateralmente
+PASS Reabertura exige outro moderador
+PASS Dono conserva direito a recurso após reabertura
+PASS Troca de função revoga sessão
+PASS Troca de função não permite julgar própria decisão
+PASS Funcionário não acessa denúncia do próprio anúncio
+PASS Shield não assume restrição legada
+PASS Terceiro não abre revisão de negociação
+PASS Somente um conflito ativo por reserva
+PASS Ambos veem caso e apenas relator vê seu relato
+PASS Moderador vê contexto, não chat nem CRM
+PASS Moderador não pode liberar estoque ou concluir reserva
+PASS Revisão independente não pode ser feita pelo primeiro moderador
+PASS Revisão administrativa não libera, nem conclui
+PASS Reserva não pode ter estoque reduzido por vendedor
+PASS Voto unilateral mantém reserva
+PASS Consenso original libera uma vez, histórico Shield preservado
+PASS Reserva encerrada não recebe novo conflito
+PASS Página e filtro inválidos rejeitados
+PASS Falha de auditoria reverte restrição e estado atomicamente
+PASS Recursos concorrentes revertem uma vez e preservam pausa
+PASS Limite diário de denúncias
+PASS Auditoria sem revisões duplicadas
+PASS Papéis auditados no banco
+PASS Triggers impedem UPDATE e DELETE do histórico
+PASS Backup contém Shield e integridade referencial
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:55021/
+Call log:
+  - navigating to "http://127.0.0.1:55021/", waiting until "load"
+
+PASS UI membro não vê fila administrativa
+PASS UI cabeçalho empilhado em tela estreita
+PASS UI denúncia cria caso e renderiza texto sem HTML
+PASS UI moderação persiste restrição
+PASS UI vendedor registra recurso
+PASS UI revisor restaura anúncio
+PASS UI cinco larguras sem overflow e sem erro JS
+Modo UI: ponte HTTP
+TOTAL 58
