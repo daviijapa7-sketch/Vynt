@@ -1,0 +1,64 @@
+PASS Migração v7→v9 preserva sessão e escolhas, sem inventar consentimento histórico
+PASS Visitante não acessa painel ou exportação
+PASS Visitante não cria pedido
+PASS Preferências opcionais desativadas por padrão
+PASS CSRF exigido para preferências
+PASS Consentimento estritamente booleano
+PASS Ativação independente e audível
+PASS Radar e Privacy compartilham as mesmas escolhas
+PASS Consentimento repetido não gera duplicação
+PASS Revogação registrada e efetiva
+PASS Outra conta não herda preferências
+PASS Exportação própria inclui perfil, anúncio, estoque, procura e metadados de foto
+PASS Exportação não contém segredos nem perfil de terceiros
+PASS Exportação tem cabeçalho no-store
+PASS Parâmetro de outro titular não aceito
+PASS Solicitação exige senha correta
+PASS Solicitação exige confirmação explícita
+PASS Solicitação exige CSRF correto
+PASS Conta administrativa não solicita encerramento automático
+PASS Solicitação concorrente única
+PASS Outro titular não vê ou cancela pedido
+PASS Pedido não revoga sessão nem exclui dados antes da revisão
+PASS Nenhum endpoint administrativo permite processar pedido
+PASS Pedido pode ser cancelado pelo titular
+PASS Operador não processa pedido cancelado ou revisão antiga
+PASS Fila operacional não retorna e-mail
+PASS Falha na auditoria reverte desativação e dados
+PASS Conta sem histórico compartilhado passa por pseudonimização
+PASS Todas as sessões revogadas e login antigo bloqueado
+PASS Identificador antigo não reutilizado, e-mail substituído
+PASS Dados opcionais, perfil, fotos e procuras removidos
+PASS Anúncio despublicado e campos identificáveis minimizados
+PASS Auditoria mínima persistida sem PII direta
+PASS Limites de reautenticação ligados ao e-mail antigo removidos
+PASS Catálogo e fotos removidos do acesso de terceiros
+PASS Favorito de produto encerrado deixa de aparecer
+PASS Reserva criada após pedido é detectada
+PASS Revisão bloqueia encerramento sem alterar estoque ou negociação
+PASS Razões de retenção visíveis apenas ao titular
+PASS Pedido em revisão pode ser cancelado
+PASS Comprador também tem impedimento de reserva
+PASS Exportação de mensagem é limitada à autoria do titular
+PASS Histórico compartilhado exige revisão mesmo sem reserva
+PASS Histórico Shield impede pseudonimização automática
+PASS Processamento conserva provas compartilhadas
+PASS Cancelamento e processamento concorrentes têm um único resultado
+PASS Retenção elimina sessões, códigos e limites expirados
+PASS Retenção mantém registros comerciais, Shield e auditoria
+PASS Auditoria append-only bloqueia atualização
+PASS Auditoria append-only bloqueia exclusão
+PASS Sessões ativas preservadas pela retenção
+PASS Backup v9 mantém integridade referencial e reserva
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:54419/
+Call log:
+  - navigating to "http://127.0.0.1:54419/", waiting until "load"
+
+PASS UI abre painel com consentimentos reais
+PASS UI exibe consentimento persistente
+PASS UI baixa JSON efetivamente gerado pela API
+PASS UI registra pedido e apresenta estado
+PASS UI cancela pedido e mantém conta
+PASS UI cinco larguras sem overflow ou erro JS
+Modo UI: ponte HTTP
+TOTAL 58

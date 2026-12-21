@@ -1,0 +1,58 @@
+PASS Migração A2→A9 preserva procura, consentimento desligado
+PASS Migração repetível
+PASS Rollback de migração A3
+PASS Visitante não acessa painel nem oportunidades
+PASS Snapshot público não contém procuras ou alertas privados
+PASS Preferências padrão desativadas
+PASS Preferências rejeitam tipos ambíguos
+PASS Preferências exigem CSRF
+PASS Sem alerta antes de consentimento
+PASS Opt-in local e correspondência retroativa
+PASS Snapshot indica alerta real
+PASS Terceiro não marca alerta lido
+PASS Terceiro não encerra procura
+PASS Isolamento de buscas e alertas
+PASS Marcar leitura persistente e idempotente
+PASS Deduplicação semântica com outra chave
+PASS Duas procuras compatíveis não duplicam alerta
+PASS Exclui anúncios próprios, fora do orçamento, categoria e substring
+PASS Publicação nova gera alerta
+PASS Pausa oculta alerta
+PASS Republicação não duplica registro
+PASS Moderação oculta alerta
+PASS Edição de preço gera correspondência
+PASS Edição incompatível oculta alerta
+PASS Opt-out oculta todos os alertas
+PASS Reativação preserva leitura sem duplicar
+PASS Encerrar uma procura mantém outra compatível
+PASS Encerrar última procura oculta alerta
+PASS Rejeita procura só pontuação
+PASS Rejeita categoria inválida
+PASS Publicação e procura concorrentes sem perder correspondência
+PASS Seis chaves concorrentes para mesma procura, um registro
+PASS Quatro contas + procura extra não atingem limiar
+PASS Quinta conta sem opt-in não contribui
+PASS Cinco contas exibem somente faixa e categoria
+PASS Oportunidades não expõem textos, IDs, orçamentos ou contatos
+PASS Oferta compatível elimina procura não atendida
+PASS Oferta pausada restaura faixa
+PASS Revogar participação remove contribuição
+PASS Limite de 20 alertas por janela móvel de 24h
+PASS Limite de 15 criações por hora
+PASS Falha injetada reverte publicação e alerta
+PASS Capacidade do piloto reverte novo consentimento
+PASS Estatística recusa catálogo acima do limite sem falsear dados
+PASS Backup A9 inclui notificações persistentes
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:53379/
+Call log:
+  - navigating to "http://127.0.0.1:53379/", waiting until "load"
+
+PASS UI badge usa estado real do servidor
+PASS UI alerta, busca e dados privados renderizados como texto
+PASS UI marca leitura no backend
+PASS UI revogação persistida
+PASS UI encerra procura
+PASS UI cria procura categorizada no backend
+PASS UI mobile sem overflow e sem erros JS
+Modo UI: ponte HTTP
+TOTAL 52

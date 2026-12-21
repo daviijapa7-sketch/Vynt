@@ -1,0 +1,50 @@
+PASS Migração v8→v9 preserva contas
+PASS Readiness falha em banco ausente
+PASS Readiness saudável e limite de disco
+PASS Segredo permissivo recusado
+PASS Segredo privado lido
+PASS Produção recusa HTTP
+PASS Configuração HTTPS sem SMTP é explícita
+PASS SMTP parcial falha na inicialização
+PASS TLS real com certificado local verificado
+PASS CA desconhecida rejeita certificado de teste
+PASS Health readiness via HTTPS
+PASS Host falso bloqueado
+PASS Método inválido no health check
+PASS Métricas privadas sem token
+PASS Métricas privadas com token errado
+PASS Login TLS: cookie __Host, Secure, HttpOnly, SameSite
+PASS HSTS e CSP em resposta HTTPS
+PASS Origem cruzada rejeitada
+PASS Conta independente autenticada
+PASS Cinco solicitações concorrentes: um token e uma fila
+PASS Payload cifrado, código não armazenado em claro
+PASS Fila permanece após reconstrução da instância Store
+PASS Falha no transporte local gera retry persistente
+PASS Backoff impede tentativa antes do prazo
+PASS Lease ativa impede outro worker
+PASS Após lease expirada, somente um worker aceita a tarefa
+PASS Aceite de transporte local não expõe código no endpoint
+PASS Código da fila recuperada permite criar conta
+PASS Código consumido não pode ser reutilizado
+PASS Falha no enqueue reverte a operação
+PASS Nenhum token órfão após falha transacional
+PASS Revogação de token remove fila via FK
+PASS Fila cheia não admite mais códigos
+PASS Chave errada falha sem expor conteúdo
+PASS Fila expirada não é entregue
+PASS SMTP_SSL real local: autenticação e DATA aceitos, sem envio externo
+PASS HTTP comercial com X-Forwarded-Proto falsificado é recusado
+PASS Reserva ativa antes do backup
+PASS Backup online tem SHA-256 e permissão privada
+PASS Restauração rejeita hash errado
+PASS Restauração em destino novo
+PASS Restauração mantém proposta, anúncio e consistência transacional
+PASS Restauração revoga sessões e tokens e não reenvia fila
+PASS Restauração não sobrescreve destino
+PASS Backup adulterado é rejeitado
+LOAD {"requests": 400, "concurrency": 16, "seconds": 1.254, "rps": 318.93, "p50_ms": 46.81, "p95_ms": 61.47, "max_ms": 131.39, "status": {"200": 400}}
+PASS 400 requisições TLS concorrentes sem erros
+PASS Métricas reais agregadas
+PASS Telemetria não inclui e-mails, senha, código ou token de métricas
+TOTAL 48
