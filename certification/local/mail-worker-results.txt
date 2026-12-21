@@ -1,0 +1,9 @@
+PASS Solicitação Identity cria token e fila durável
+PASS Worker separado sem root registra falha SMTP real
+PASS Backoff e tentativa persistem após saída do worker
+PASS Novo processo worker recupera fila e conclui SMTP_TLS local
+PASS Mensagem aceita somente pelo destinatário sintético local
+PASS Fila esvaziada, contadores persistidos e token utilizável
+PASS Código entregue localmente cria conta verificada sem fila restante
+PASS Código entregue não pode ser reutilizado
+TOTAL 8

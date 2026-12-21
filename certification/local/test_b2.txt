@@ -1,0 +1,46 @@
+PASS RFC 6238 SHA-1: seis vetores de referência
+PASS Janela de tolerância ±1 e formato estrito
+PASS Reutilização e contador antigo recusados
+PASS Migração v9→v10 preserva membros e bloqueia sessão administrativa legada
+PASS Modo MFA obrigatório falha sem chave
+PASS Membro não pode receber fator administrativo
+PASS Código de confirmação incorreto não cria fator
+PASS Segredos cifrados, contador de cadastro e histórico sem segredo
+PASS Cadastro revoga todas as sessões administrativas antigas
+PASS Fator cifrado não pode ser transferido para outro usuário
+PASS Chave errada bloqueia inicialização do modo obrigatório
+PASS Busca otimizada mantém semântica anterior em 13 consultas multilíngues
+PASS Cache de busca mantém a mesma semântica multilíngue
+PASS Atualização SQL invalida cache; busca usa os dados novos sem texto antigo
+PASS Atualização explícita reconstitui texto normalizado
+PASS Índices de categoria/ordenação migrados
+PASS Visitante não acessa fila administrativa
+PASS Senha sozinha não cria sessão de administrador
+PASS Código malformado rejeitado sem sessão
+PASS Membro entra sem MFA e não acessa fila Shield
+PASS Senha errada não consome o TOTP correto
+PASS Duas autenticações TLS com mesmo TOTP: apenas uma sessão
+PASS Cookie seguro HttpOnly SameSite Strict emitido após MFA
+PASS Sessão com MFA acessa a fila real do Shield
+PASS Reenvio do TOTP já utilizado não cria sessão
+PASS Recuperação pública sem transporte de e-mail retorna indisponibilidade
+PASS Segundo administrador com fator próprio acessa Shield
+PASS Provas MFA persistem apenas vinculadas a sessões existentes
+PASS Rotação offline revoga a sessão anterior
+PASS Rotação remove prova antiga e registra evento
+BLOCKED native browser Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://127.0.0.1:42851/
+Call log:
+  - navigating to "https://127.0.0.1:42851/", waiting until "load"
+
+PASS Chromium: campo OTP rotulado e autocomplete one-time-code
+PASS Chromium: login MFA integrado ao servidor
+UI bridge
+PASS Auditoria MFA rejeita UPDATE e DELETE
+PASS Restauração revoga sessões, fatores e provas administrativas
+PASS Auditoria detecta texto de busca adulterado
+PASS Backup rejeita índice de busca derivado adulterado
+PASS Restauração não permite login administrativo sem novo enrolamento
+PASS Remoção do cargo revoga sessão e elimina fator
+PASS Despromoção registrada e sem prova remanescente
+PASS Promoção sem fator é bloqueada no modo obrigatório
+TOTAL 40

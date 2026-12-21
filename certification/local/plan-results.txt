@@ -1,0 +1,15 @@
+PASS Runtime B2 e interface byte a byte preservados
+RUNTIME_FILES 40
+PASS Compose original: backend sem portas, readonly e cap_drop
+PASS Overlay de certificação: apenas porta 443 loopback
+PASS Caddyfile de ensaio preserva regras de roteamento e acrescenta CA local
+PASS Workflow manual, privado, confirmação explícita e timeout
+PASS CI somente leitura e preserva falhas
+PASS Scripts passam sintaxe bash
+PASS certify-b3.sh recusa execução sem autorização do runner descartável
+PASS certify-compose.sh recusa execução sem autorização do runner descartável
+PASS Gate P95 aceita medições reais aprovadas
+PASS Gate P95 rejeita evidência histórica negativa B2
+PASS Gate P95 rejeita evidência ausente
+PASS Tentativa real de dependências mantém Compose e SCA bloqueados
+TOTAL 13

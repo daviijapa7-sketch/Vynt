@@ -1,0 +1,77 @@
+{
+  "environment": "Nginx TLS loopback + Uvicorn subprocess non-root, historical deps, no Docker/Caddy",
+  "nginx": "nginx version: nginx/1.26.3",
+  "uid": 10001,
+  "catalog_records": 2400,
+  "initial_photos": 480,
+  "initial_image_bytes": 80779830,
+  "concurrency": 24,
+  "all": {
+    "requests": 768,
+    "seconds": 1.706,
+    "rps": 450.23,
+    "p50_ms": 58.09,
+    "p95_ms": 83.03,
+    "max_ms": 133.67,
+    "status": {
+      "200": 768
+    }
+  },
+  "by_kind": {
+    "catalog": {
+      "requests": 480,
+      "seconds": 1.706,
+      "rps": 281.39,
+      "p50_ms": 66.82,
+      "p95_ms": 84.82,
+      "max_ms": 106.23,
+      "status": {
+        "200": 480
+      }
+    },
+    "favorite": {
+      "requests": 120,
+      "seconds": 1.706,
+      "rps": 70.35,
+      "p50_ms": 24.84,
+      "p95_ms": 52.56,
+      "max_ms": 133.67,
+      "status": {
+        "200": 120
+      }
+    },
+    "full_image": {
+      "requests": 40,
+      "seconds": 1.706,
+      "rps": 23.45,
+      "p50_ms": 18.87,
+      "p95_ms": 44.89,
+      "max_ms": 48.07,
+      "status": {
+        "200": 40
+      }
+    },
+    "thumbnail": {
+      "requests": 120,
+      "seconds": 1.706,
+      "rps": 70.35,
+      "p50_ms": 19.14,
+      "p95_ms": 42.48,
+      "max_ms": 60.44,
+      "status": {
+        "200": 120
+      }
+    },
+    "upload": {
+      "requests": 8,
+      "seconds": 1.706,
+      "rps": 4.69,
+      "p50_ms": 97.82,
+      "p95_ms": 129.3,
+      "max_ms": 129.3,
+      "status": {
+        "200": 8
+      }
+    }
+  }
+}

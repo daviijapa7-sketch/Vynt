@@ -1,0 +1,19 @@
+PASS Catálogo representativo, fotos e invariantes
+PASS Processo ASGI sem root
+PASS Nginx real: TLS local verificado, catálogo disponível
+PASS Autenticação de piloto impede acesso anônimo
+PASS Rotas internas de operação ocultas no gateway
+PASS Cliente não confia em certificado local sem CA
+PASS Backend HTTP direto sem proxy recusa aplicação
+PASS Usuários comuns autenticados pelo proxy e CSRF individual
+PASS Origem externa recusada no gateway real
+PASS Conta comum não acessa fila administrativa
+PASS MFA obrigatório através do proxy
+PASS Concorrência MFA real através do proxy: um aceite, um bloqueio
+PASS Cookie TLS seguro e acesso administrativo autorizado
+PASS Gateway sobrescreve IP e esquema encaminhados pelo cliente
+Traceback (most recent call last):
+  File "/mnt/data/vynt-beta-b3/certification/test_gateway.py", line 124, in <module>
+    vid=a.call('/trade/listings/1')[1]['variants'][0]['id'];r=b.call('/trade/offers','POST',{'listing_id':1,'variant_id':vid,'quantity':1,'unit_cents':9000});assert r[0]==200,r;oid=r[1]['id'];rev=a.call('/trade/offers/'+str(oid))[1]['offer']['revision'];check('Reserva comercial através do proxy',a.call('/trade/offers/'+str(oid),'PUT',{'revision':rev,'action':'accept'})[0]==200)
+                                                                                                                                                                     ^^^^^^^^^
+AssertionError: (422, {'error': 'Chave de operação obrigatória'}, {'server': 'nginx/1.26.3', 'date': 'Thu, 17 Dec 2026 17:18:22 GMT', 'content-type': 'application/json', 'content-length': '44', 'connection': 'keep-alive', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'no-referrer', 'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=()', 'cross-origin-resource-policy': 'same-origin', 'content-security-policy': "default-src 'none'; script-src 'sha256-AlnDcztamVu8OcF0wuvFgD//lP1383coPHxM11oADjU='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'", 'strict-transport-security': 'max-age=31536000'})

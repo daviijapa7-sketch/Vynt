@@ -1,0 +1,6 @@
+{
+  "snapshot_and_restore_ms": 988.73,
+  "restore_service_restart": true,
+  "offsite": false,
+  "synthetic_only": true
+}

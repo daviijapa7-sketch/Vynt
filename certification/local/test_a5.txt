@@ -1,0 +1,54 @@
+PASS Migração A4→B2 preserva anúncio e estoque
+PASS Reabertura A5
+PASS Rollback integral da migração Business
+PASS Visitante não acessa nenhum painel Business
+PASS Painel vazio não inventa indicadores
+PASS Estoque próprio separado de outro vendedor
+PASS Propostas abertas, reservas e concluídos separados em centavos
+PASS Cancelamentos e recusas não entram em concluídos
+PASS Conclusão bilateral não é pagamento verificado
+PASS Estoque físico inclui reservado; pausado não é saldo publicado
+PASS Aguardando vendedor calcula turno real
+PASS Compras não contam como vendas do comprador
+PASS Lista de negociações não inclui dados pessoais nem negócios alheios
+PASS Filtros de estados e estoque corretos
+PASS Parâmetros inválidos recusados
+PASS Fila vazia para reserva recente
+PASS Fila inclui reserva antiga mesmo com anúncio restrito
+PASS Terceiro e comprador não têm fila comercial do vendedor
+PASS Revisão não libera estoque
+PASS CRM deduplica contatos de conversa e proposta
+PASS CRM bloqueia acesso cruzado e visitante
+PASS CRM exige CSRF e origem
+PASS CRM valida estágio, campos, tipo, revisão e nota
+PASS CRM persiste nota literal e estágio
+PASS Nota não é visível ao comprador ou outro vendedor
+PASS CRM por outra referência aponta ao mesmo contato
+PASS CRM concorrente aceita só uma revisão
+PASS CRM arquivamento não muda estado de negociação
+PASS Radar Business usa faixa agregada original
+PASS Revogação de consentimento suprime faixa imediatamente
+PASS Paginação não trunca contagem total
+PASS Página fora do intervalo retorna última página
+PASS Aceite concorrente e snapshots consistentes
+PASS Cancelamento remove fila, preserva histórico do funil
+PASS Backup B2 contém CRM e integridade referencial
+BLOCKED: navegador nativo: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:60205/
+Call log:
+  - navigating to "http://127.0.0.1:60205/", waiting until "load"
+
+PASS UI atalho comercial visível para conta autenticada
+PASS UI mostra valor concluído real e ressalva de pagamento
+PASS UI desktop sem overflow do painel
+PASS UI filtro concluídos usa API
+PASS UI lista paginada de estoque
+PASS UI navega para segunda página
+PASS UI salva CRM com texto literal no servidor
+PASS UI fila mostra reserva antiga sem botão de liberação
+PASS UI Radar vazio explicita mínimo de privacidade
+PASS UI cinco larguras sem overflow
+PASS UI sem erros JS e sem overflow mobile
+PASS UI esconde atalho após logout
+PASS UI nova conta não herda métricas do vendedor
+Modo UI: ponte HTTP
+TOTAL 48

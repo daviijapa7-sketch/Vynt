@@ -1,0 +1,9 @@
+PASS Solicitação Identity cria token e fila durável
+PASS Worker separado sem root registra falha SMTP real
+PASS Backoff e tentativa persistem após saída do worker
+PASS Novo processo worker recupera fila e conclui SMTP_TLS local
+Traceback (most recent call last):
+  File "/mnt/data/vynt-beta-b3/certification/test_mail_worker.py", line 63, in <module>
+    msg=BytesParser(policy=policy.default).parsebytes(received[0]);code=re.search(r'(?m)^[A-Za-z0-9_-]{43}$',msg.get_content()).group(0)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'

@@ -1,0 +1,39 @@
+PASS Login: IP continua contabilizado quando conta já bloqueada
+PASS Login: contador por IP limitado e persistente
+PASS Identity: IP bloqueado mesmo com e-mail diferente
+PASS Identity: contador persistente
+PASS 48 rejeições concorrentes não perdem incrementos
+PASS Cabeçalho Host duplicado recusado
+PASS Cabeçalho CSRF duplicado recusado
+PASS Gate recusa três dependências antigas
+PASS Gate aceita versões candidatas simuladas; não comprova compatibilidade
+PASS 2.400 anúncios e 2.400 variantes consistentes
+PASS Catálogo real TLS, 2.400 resultados, 100 páginas
+PASS Cabeçalhos de isolamento adicionais
+PASS Favoritos da página e total individual
+PASS Busca e categoria em página distante
+PASS Exportação privada de dados em catálogo maior
+PASS TLS real: origem duplicada recusada
+PASS JSON excessivo recusado sem efeitos
+PASS TLS real: corpo incompleto encerra com 408
+PASS Reserva real satisfaz cinco invariantes comerciais
+PASS Restauração íntegra preserva reserva e revoga sessões
+PASS Invariante detecta estoque negativo lógico e histórico incompatível
+PASS Backup com estoque inconsistente recusado sem arquivo final
+PASS Carga TLS: 1.600 leituras concorrentes sem falha
+PASS Carga mista: 480 requisições sem falha
+PASS 120 escritas mistas persistidas e integridade mantida
+LOAD {"catalog_records": 2400, "concurrency": 24, "read": {"requests": 1600, "seconds": 6.052, "rps": 264.39, "p50_ms": 87.03, "p95_ms": 124.11, "max_ms": 159.09, "status": {"200": 1600}}, "mixed_360_reads_120_writes": {"requests": 480, "seconds": 1.657, "rps": 289.75, "p50_ms": 88.72, "p95_ms": 126.0, "max_ms": 176.38, "status": {"200": 480}}, "environment": "loopback TLS; Uvicorn OperationalApp; no Caddy/Docker; synthetic fixtures"}
+BLOCKED native browser Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://127.0.0.1:49607/
+Call log:
+  - navigating to "https://127.0.0.1:49607/", waiting until "load"
+
+PASS Interface: título Beta e idioma pt-BR
+PASS Interface: dados comerciais legados removidos
+PASS Acessibilidade: primeiro Tab alcança atalho para catálogo
+PASS Acessibilidade: atalho move foco para título do catálogo
+PASS Acessibilidade: indicador de foco visível
+PASS Interface: cinco larguras sem overflow horizontal
+PASS Interface: sem erros JavaScript
+UI bridge
+TOTAL 32

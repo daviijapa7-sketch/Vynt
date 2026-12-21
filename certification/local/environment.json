@@ -1,0 +1,38 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "cgroup": {
+    "cpu.max": "400000 100000",
+    "memory.max": "4294967296"
+  },
+  "packages": {
+    "starlette": "0.50.0",
+    "uvicorn": "0.48.0",
+    "Pillow": "12.3.0",
+    "cryptography": "46.0.4",
+    "anyio": "4.13.0",
+    "argon2-cffi": "25.1.0",
+    "playwright": "1.57.0"
+  },
+  "tools": {
+    "docker": false,
+    "podman": false,
+    "caddy": false,
+    "nginx": true,
+    "go": true,
+    "trivy": false,
+    "pip-audit": false,
+    "openssl": true,
+    "chromium": true
+  },
+  "docker_socket_present": false,
+  "dns_observed": {
+    "proxy.golang.org": "[Errno -3] Temporary failure in name resolution",
+    "registry-1.docker.io": "[Errno -3] Temporary failure in name resolution",
+    "pypi.org": "[Errno -3] Temporary failure in name resolution"
+  },
+  "caddy_download": "Official GitHub release asset attempt blocked by download tool (asset could not be opened/verified); no executable downloaded.",
+  "github_repository_search": "Connected GitHub search VYNT in:name returned zero repositories. No repository was created or uploaded.",
+  "network_external_deploy": false
+}
