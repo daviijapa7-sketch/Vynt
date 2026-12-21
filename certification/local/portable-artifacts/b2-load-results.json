@@ -1,0 +1,27 @@
+{
+  "catalog_records": 2400,
+  "concurrency": 24,
+  "read": {
+    "requests": 1600,
+    "seconds": 5.183,
+    "rps": 308.73,
+    "p50_ms": 76.0,
+    "p95_ms": 92.8,
+    "max_ms": 127.92,
+    "status": {
+      "200": 1600
+    }
+  },
+  "mixed_360_reads_120_writes": {
+    "requests": 480,
+    "seconds": 1.63,
+    "rps": 294.53,
+    "p50_ms": 90.08,
+    "p95_ms": 123.65,
+    "max_ms": 142.71,
+    "status": {
+      "200": 480
+    }
+  },
+  "environment": "loopback TLS; Uvicorn OperationalApp; no Caddy/Docker; synthetic fixtures"
+}
