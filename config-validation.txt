@@ -1,0 +1,2 @@
+PASS YAML parsed by PyYAML 6.0.3; app/worker no published ports; shared persistent data; proxy static IP matches trusted proxy; non-root Dockerfile; pilot gate and internal route block present; shell syntax; HTML unchanged.
+NOT RUN Docker build, docker compose config, Caddy validation, ACME or cloud deploy (tools absent).

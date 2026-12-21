@@ -1,0 +1,3 @@
+docker: indisponível
+caddy: indisponível
+pip-audit: indisponível

@@ -1,0 +1,75 @@
+{
+  "catalog_records": 2400,
+  "initial_processed_images": 480,
+  "initial_image_bytes": 80779830,
+  "concurrency": 24,
+  "all": {
+    "requests": 768,
+    "seconds": 16.151,
+    "rps": 47.55,
+    "p50_ms": 617.22,
+    "p95_ms": 1064.59,
+    "max_ms": 1307.69,
+    "status": {
+      "200": 768
+    }
+  },
+  "by_kind": {
+    "catalog": {
+      "requests": 480,
+      "seconds": 16.151,
+      "rps": 29.72,
+      "p50_ms": 797.24,
+      "p95_ms": 1101.09,
+      "max_ms": 1307.69,
+      "status": {
+        "200": 480
+      }
+    },
+    "favorite": {
+      "requests": 120,
+      "seconds": 16.151,
+      "rps": 7.43,
+      "p50_ms": 14.88,
+      "p95_ms": 27.42,
+      "max_ms": 96.68,
+      "status": {
+        "200": 120
+      }
+    },
+    "full_image": {
+      "requests": 40,
+      "seconds": 16.151,
+      "rps": 2.48,
+      "p50_ms": 12.34,
+      "p95_ms": 19.51,
+      "max_ms": 96.19,
+      "status": {
+        "200": 40
+      }
+    },
+    "thumbnail": {
+      "requests": 120,
+      "seconds": 16.151,
+      "rps": 7.43,
+      "p50_ms": 11.73,
+      "p95_ms": 23.59,
+      "max_ms": 68.37,
+      "status": {
+        "200": 120
+      }
+    },
+    "upload": {
+      "requests": 8,
+      "seconds": 16.151,
+      "rps": 0.5,
+      "p50_ms": 62.41,
+      "p95_ms": 87.17,
+      "max_ms": 133.73,
+      "status": {
+        "200": 8
+      }
+    }
+  },
+  "environment": "HTTPS loopback, 24 threads, synthetic media, uploads serial by lock within mixed workload, no Caddy/Docker"
+}

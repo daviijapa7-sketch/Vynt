@@ -1,0 +1,5 @@
+.b1-skip{position:fixed;top:8px;left:8px;z-index:10000;padding:12px 16px;border-radius:10px;background:#fff;color:#17171a;font-weight:700;transform:translateY(-200%)}
+.b1-skip:focus{transform:none}
+:where(button,a,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #e3293d!important;outline-offset:3px!important}
+#catalogtitle{scroll-margin-top:90px}dialog :where(button,a,input,select,textarea){scroll-margin:12px}dialog button{min-height:24px}.bottom button{min-height:44px}
+@media(prefers-reduced-motion:reduce){.b1-skip{transition:none}}

@@ -1,0 +1,5 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+ERROR: Could not find a version that satisfies the requirement starlette==1.10.0 (from versions: none)
+ERROR: No matching distribution found for starlette==1.10.0
+
+Download direto alternativo: files.pythonhosted.org wheel Starlette 1.10.0 — tentativa falhou (download failed); nenhum wheel instalado.
