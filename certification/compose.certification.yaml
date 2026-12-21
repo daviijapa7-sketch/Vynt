@@ -1,0 +1,7 @@
+# For an isolated disposable certification runner ONLY. Compose >= 2.24.4.
+services:
+  caddy:
+    ports: !override
+      - '127.0.0.1:443:443'
+    volumes:
+      - ./Caddyfile.certification:/etc/caddy/Caddyfile:ro
