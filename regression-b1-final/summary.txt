@@ -1,0 +1,12 @@
+test_a2: 48/48
+test_a3: 52/52
+test_a4: 70/70
+test_a5: 48/48
+test_a6: 58/58
+test_a7: 55/55
+test_a8: 58/58
+test_a9: 48/48
+test_alpha: 50/50
+TOTAL 487/487
+B1 32/32 + gate/auditoria 7/7
+TOTAL GERAL 526/526
